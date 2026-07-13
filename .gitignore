@@ -1,0 +1,33 @@
+# Weights and sample data
+weights/
+data/samples/
+yolov8n.pt
+yolov8s.pt
+yolov8s-pose.pt
+
+# Output artifacts
+out/
+runs/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Models (trained artifacts — run make train-momentum)
+models/momentum.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
